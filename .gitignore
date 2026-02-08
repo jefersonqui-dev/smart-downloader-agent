@@ -1,0 +1,19 @@
+# --- Datos del Agente (Ignorar obligatoriamente) ---
+chrome-profile/
+musica descargada/
+
+# --- Entornos Virtuales y Python ---
+venv/
+env/
+__pycache__/
+*.pyc
+
+# --- Archivos de Sistema y Editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Logs y Notebooks ---
+*.log
+.ipynb_checkpoints/
